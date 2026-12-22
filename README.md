@@ -1,6 +1,4 @@
-# Supply-Chain-Analysis---Final-Project-Dibimbing
-
-# 📦 Supply Chain Analysis: Improving OTIF Performance & Optimizing Logistics Costs
+# Supply Chain Analysis: Improving OTIF Performance & Optimizing Logistics Costs
 
 **An End-to-End Data Analytics Project | Python & Power BI**
 
@@ -22,7 +20,7 @@ The ultimate goal is to identify opportunities to improve supply chain reliabili
 - [Business Context & Problem Statement](#-business-context--problem-statement)
 - [Business Questions & Objectives](#-business-questions--objectives)
 - [Dataset Overview](#-dataset-overview)
-- [Tools & Technologies](#-tools--technologies)
+- [Tools & Techniques](#-tools--techniques)
 - [Analytical Methodology](#-analytical-methodology)
 - [Data Preparation](#-data-preparation)
 - [Key Performance Indicators](#-key-performance-indicators)
@@ -422,9 +420,9 @@ The dashboard translates the analytical results into visual insights, helping st
 - Monthly and seasonal trends.
 - Logistics cost analysis.
 
-![Supply Chain Analysis Dashboard](images/supply-chain-dashboard.png)
+![Supply Chain Analysis Dashboard]
+---<img width="934" height="552" alt="OTIF Performance Dashboard" src="https://github.com/user-attachments/assets/668ee18c-515f-4d39-83fe-3f124e4ea9ed" />
 
----
 
 ## Project Limitations
 
